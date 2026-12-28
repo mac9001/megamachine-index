@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+.cloudflare
+*.tsbuildinfo
+db/*.sqlite
+.env
+.env.local
+.DS_Store
+__pycache__
+*.pyc
