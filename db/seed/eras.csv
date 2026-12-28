@@ -1,0 +1,7 @@
+id,name,sort_order,description
+early-industrial,Early Industrial (Pre-1940),1,"Pioneering steel-age turbines and heavy hydro machinery erected during the first great wave of continental electrification."
+mid-century,Mid-Century Titans (1940–1969),2,"Wartime rail artillery, wooden super-flying boats, Apollo rocket crawlers, articulated steam locomotives, and 12,000-tonne strip-mining draglines."
+late-twentieth,Late 20th Century (1970–1999),3,"Peak bucket-wheel excavators, the longest ships ever built, Antonov strategic airlifters, Channel Tunnel boring machines, and early offshore crane semis."
+modern-2000s,Modern Megaprojects (2000–2009),4,"Mega-turbine dams, the Large Hadron Collider, superjumbo jets, marine diesel record-holders, 20,000-tonne shipyard gantries, and early ultra-class haul trucks."
+modern-2010s,Ultra-Class Era (2010–2019),5,"450-tonne payload trucks, 17-meter TBMs, Stratolaunch twin-fuselage aircraft, Pioneering Spirit, Sleipnir, Prelude FLNG, and 500-meter radio telescopes."
+current-2020s,2020s Frontier (2020–Present),6,"24,000-TEU boxships, 250,000-GT cruise ships, 15-MW offshore wind turbines, next-gen high-speed rail, nuclear icebreakers, and fusion megaprojects."
