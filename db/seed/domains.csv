@@ -1,0 +1,8 @@
+id,name,sort_order,description
+land-mining,Land & Mining,1,"Self-propelled bucket-wheel excavators, walking draglines, electric rope shovels, overburden conveyor bridges, space-rocket crawlers, and ultra-class haul trucks moving mountains of earth."
+sea-offshore,Sea & Offshore,2,"Supertankers, floating LNG processing hulls, ultra-large container vessels, mega cruise ships, nuclear icebreakers, aircraft carriers, and semi-submersible heavy-lift ships."
+air-heavy-lift,Air & Heavy Lift,3,"Record-wingspan launch carriers, outsized cargo transports, superjumbo airliners, historic flying boats, heavy-lift helicopters, and hybrid airships."
+cranes-rigging,Cranes & Rigging,4,"Ring cranes, crawler cranes, twin-hull offshore decommissioning vessels, semi-submersible crane platforms, and shipyard mega-gantries rated up to 48,000 tonnes."
+tunneling-civil,Tunneling & Civil,5,"Mega-diameter earth-pressure and slurry tunnel boring machines plus modular rail viaduct girder launchers carving modern urban and alpine corridors."
+rail-transport,Rail & Transport,6,"Record-length ore trains, high-speed electric trainsets, maglev systems, articulated steam titans, heavy electric locomotives, and historic railway artillery."
+energy-industrial,Energy & Industrial,7,"Particle colliders, fusion tokamaks, radio telescope arrays, giant hydroelectric Francis turbines, marine two-stroke diesel engines, gas turbines, and offshore wind giants."

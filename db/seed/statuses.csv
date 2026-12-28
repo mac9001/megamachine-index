@@ -1,0 +1,6 @@
+id,name,sort_order,description
+active,Active,1,"Currently in commercial, scientific, transport, or operational service."
+retired,Retired,2,"Withdrawn from regular operation with primary hardware decommissioned, stored, or awaiting repurposing."
+scrapped-lost,Scrapped / Lost,3,"Dismantled, recycled for steel, or destroyed in conflict after completing its historic service life."
+preserved,Preserved,4,"Intentionally retained as a museum exhibit, heritage monument, or static engineering landmark."
+under-construction,Under Construction,5,"Hardware fabrication, flight testing, or assembly is actively underway ahead of full commissioning."
